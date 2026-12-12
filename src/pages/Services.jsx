@@ -37,9 +37,17 @@ export default function Services() {
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {categories.map((category, index) => {
-              const count = getServicesByCategory(category.id, {
+              const services = getServicesByCategory(category.id, {
                 includeDrafts: preview,
-              }).length;
+              });
+
+              const treatmentCount = services.filter(
+                (service) => !service.isAddOn
+              ).length;
+
+              const addOnCount = services.filter(
+                (service) => service.isAddOn
+              ).length;
 
               return (
                 <CategoryCard
@@ -47,11 +55,16 @@ export default function Services() {
                   category={category}
                   index={index}
                   subtitle={
-                    preview
-                      ? `${count} treatments in review`
-                      : count
-                        ? `${count} treatments`
-                        : "View category"
+                    services.length
+                      ? [
+                          treatmentCount > 0 &&
+                            `${treatmentCount} treatment${treatmentCount !== 1 ? "s" : ""}`,
+                          addOnCount > 0 &&
+                            `${addOnCount} add-on${addOnCount !== 1 ? "s" : ""}`,
+                        ]
+                          .filter(Boolean)
+                          .join(" · ")
+                      : "View category"
                   }
                 />
               );

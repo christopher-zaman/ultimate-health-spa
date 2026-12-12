@@ -1491,7 +1491,7 @@
   {
     "id": "1000f-6f38fdcd-ba09-48e9-baf7-aaae3dd9c839",
     "sourceName": "Microdermabracion",
-    "name": "Microdermabracion",
+    "name": "Microdermabrasion",
     "sourceCategory": "Facials",
     "categoryId": "facials-skincare",
     "sourceDescription": "Experience the ultimate skin exfoliation with our Microdermabrasion treatment for a radiant, rejuvenated complexion!",
@@ -2013,7 +2013,7 @@
   {
     "id": "1000f-4f587fb7-73e4-47cc-a49e-ef2b35702571",
     "sourceName": "Wellness visit, GLP-3",
-    "name": "Wellness visit, GLP-3",
+    "name": "Wellness visit, GLP-1",
     "sourceCategory": "None",
     "categoryId": "wellness-injections",
     "sourceDescription": "Reta is an advanced peptide that targets multiple metabolic pathways to support appetite control, weight loss, and improved metabolic health. Your provider will discuss the potential benefits, expected results, and whether this therapy aligns with your overall wellness goals.",
@@ -2055,7 +2055,7 @@
   {
     "id": "1000f-b089096a-0ffe-4d57-9406-de4125c3e3c9",
     "sourceName": "Exomind Demo",
-    "name": "Exomind Demo",
+    "name": "ExoMind Demo",
     "sourceCategory": "Mental Wellness",
     "categoryId": "mental-wellness",
     "sourceDescription": "Experience the future of mindfulness with our Exomind Demo—an innovative session designed to enhance mental clarity and focus through advanced technology.",

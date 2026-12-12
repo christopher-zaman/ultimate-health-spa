@@ -34,7 +34,8 @@ export default function Hero() {
             fontSize: "clamp(3.5rem, 7vw, 7rem)",
             fontWeight: 400,
             lineHeight: 1.05,
-            letterSpacing: "-0.055em",
+            letterSpacing: "-0.035em",
+            wordSpacing: "0.06em",
           }}
         >
           Beauty and wellness,{" "}

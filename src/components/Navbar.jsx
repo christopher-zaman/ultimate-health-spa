@@ -84,12 +84,12 @@ export default function Navbar() {
         className="h-10 w-auto shrink-0 object-contain"
       />
 
-      <span className="whitespace-nowrap">
-        ULTIMATE{" "}
-        <span className="text-[#D4AD65]">
-          HEALTH SPA
-        </span>
+     <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+      <span>ULTIMATE</span>
+      <span className="text-[#D4AD65]">
+        HEALTH SPA
       </span>
+    </span>
     </Link>
 
         <div className="hidden items-center gap-7 md:flex">

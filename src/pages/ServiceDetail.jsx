@@ -7,6 +7,7 @@ import ServiceCard from "../components/ServiceCard";
 import CategoryBanner from "../components/CategoryBanner";
 import GoldDivider from "../components/GoldDivider";
 import CertificationBadges from "../components/CertificationBadges";
+import FrequentlyAskedQuestions from "../components/FrequentlyAskedQuestions";
 
 export default function ServiceDetail() {
   const { slug } = useParams();
@@ -132,42 +133,12 @@ return (
         </section>
       )}
 
-      {content?.faqs?.length > 0 && (
-        <section
+      {/* Frequently Asked Questions */}
+        <FrequentlyAskedQuestions
+          faqs={content?.faqs}
+          id="service-faq"
           className="mt-14 max-w-4xl"
-          aria-labelledby="service-faq-heading"
-        >
-          <h2
-            id="service-faq-heading"
-            className="mb-8 text-3xl font-semibold text-stone-900"
-          >
-            Frequently asked questions
-          </h2>
-
-          <div className="divide-y divide-stone-200 border-y border-stone-200">
-            {content.faqs.map((faq) => (
-              <details
-                key={faq.question}
-                className="group py-5"
-              >
-                <summary className="flex cursor-pointer items-center justify-between gap-4 font-semibold text-stone-900">
-                  {faq.question}
-                  <span
-                    aria-hidden="true"
-                    className="text-xl text-amber-800"
-                  >
-                    +
-                  </span>
-                </summary>
-
-                <p className="mt-4 leading-7 text-stone-600">
-                  {faq.answer}
-                </p>
-              </details>
-            ))}
-          </div>
-        </section>
-      )}
+        />
 
       <section
         className="mt-10 pt-0"

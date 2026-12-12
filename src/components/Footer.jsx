@@ -132,10 +132,12 @@ export default function Footer() {
 
             <div className="spa-footer__gallery">
               {gallery.map((src, index) => (
-                <Link
-                  to="/about"
+                <a
+                  href="https://www.instagram.com/ultimatehealthspa"
                   key={src}
-                  aria-label={`Explore Ultimate Health Spa gallery image ${index + 1}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`View Ultimate Health Spa on Instagram ${index + 1}`}
                 >
                   <img
                     src={src}
@@ -144,7 +146,7 @@ export default function Footer() {
                     width="160"
                     height="120"
                   />
-                </Link>
+                </a>
               ))}
             </div>
 
@@ -186,10 +188,8 @@ export default function Footer() {
 
         <div className="spa-footer__bottom">
           <span>
-            © {new Date().getFullYear()} Ultimate Health Spa.
-            All rights reserved.
+            {`© ${new Date().getFullYear()} Ultimate Health Spa. All rights reserved.`}
           </span>
-
           <div className="spa-footer__bottom-links">
             <Link to="/privacy">Privacy Policy</Link>
             <span aria-hidden="true">|</span>
