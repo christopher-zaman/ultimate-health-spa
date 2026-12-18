@@ -136,6 +136,13 @@ export default function Navbar() {
         </Link>
 
         <div className="my-1 border-t border-[#E8DCC8]" />
+        {/* Featured Flat Fee Botox */}
+        <Link
+          to="/services/flat-fee-tox"
+          className="mb-2 block rounded-md border border-[#D9CBB6] bg-[#F9F3E7] px-4 py-3 text-sm font-semibold text-[#795727] transition-colors duration-300 hover:bg-[#34291F] hover:text-[#F4D993]"
+        >
+          Flat Fee Botox
+        </Link>
 
         {categories.map((c) => (
           <Link
@@ -222,6 +229,14 @@ export default function Navbar() {
                 className="block text-sm font-semibold text-[#A67C32]"
               >
                 View All Services
+              </Link>
+              {/* Featured Flat Fee Botox */}
+              <Link
+                to="/services/flat-fee-tox"
+                onClick={() => setOpen(false)}
+                className="block border-l-2 border-[#D4AD65] pl-3 text-sm font-semibold text-[#795727]"
+              >
+                Flat Fee Botox
               </Link>
               {categories.map((c) => (
                 <Link

@@ -6,12 +6,15 @@ import FrequentlyAskedQuestions from "../components/FrequentlyAskedQuestions";
 import Testimonials from "../components/Testimonials";
 import { homeFaqs } from "../content/homeFaqs";
 import BeforeAfterGallery from "../components/BeforeAfterGallery";
+import FeaturedPromotions from "../components/FeaturedPromotions";
 
 function Home() {
   return (
     <>
       <Hero />
 
+      <FeaturedPromotions />
+      
       <FeaturedTreatments />
 
       <AboutSection />
