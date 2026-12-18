@@ -12,6 +12,10 @@ const pageSEO = {
   "/services": ["Spa & Aesthetic Services in Leesburg, FL | Ultimate Health Spa", "Browse facials, microneedling, waxing, fillers, body contouring, and wellness services at Ultimate Health Spa in Leesburg, Florida."],
   "/contact": ["Contact Ultimate Health Spa | Leesburg, FL", "Contact Ultimate Health Spa in Leesburg, Florida, for service questions, location details, and online appointment booking."],
   "/privacy": ["Privacy Policy | Ultimate Health Spa", "Read the privacy policy for the Ultimate Health Spa website."],
+  "/services/flat-fee-tox": [
+  "Flat Fee Tox in Leesburg, FL | Ultimate Health Spa",
+  "Compare Upper Face and Full Face Tox treatments at Ultimate Health Spa in Leesburg, Florida. Explore flat-fee pricing, included treatment areas, Letybo and Xeomin.",
+],
 };
 const categoryDescriptions = {
   "facials-skincare": "Explore facials and skincare treatments at Ultimate Health Spa in Leesburg, Florida. View services and book online.",

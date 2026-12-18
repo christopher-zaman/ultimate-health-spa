@@ -70,7 +70,35 @@ return (
         ← All services
       </Link>
 
-      {/* Existing treatment highlights and remaining sections follow */}
+      {/* Flat Fee Tox promotion */}
+{category.id === "botox-fillers" && (
+  <section className="mt-10 flex flex-col items-start justify-between gap-8 border border-[#D4AD65] bg-[#34291F] p-8 md:flex-row md:items-center md:p-12">
+
+    <div>
+      <p className="mb-3 text-xs font-medium uppercase tracking-[.22em] text-[#D4AD65]">
+        Featured Treatment
+      </p>
+
+      <h2 className="font-serif text-3xl font-normal text-[#FCF8F2] md:text-4xl">
+        Discover Flat Fee Tox
+      </h2>
+
+      <p className="mt-4 max-w-xl leading-7 text-[#D8CEC2]">
+        Compare Upper Face and Full Face treatments,
+        explore included areas, and discover our
+        straightforward pricing.
+      </p>
+    </div>
+
+    <Link
+      to="/services/flat-fee-tox"
+      className="inline-flex shrink-0 items-center justify-center rounded-full bg-[#D4AD65] px-8 py-4 text-sm font-semibold uppercase tracking-wider text-[#34291F] transition-colors hover:bg-[#F4D993]"
+    >
+      Explore Flat Fee Tox →
+    </Link>
+
+  </section>
+)}
 
       <section
         aria-labelledby="available-treatments"

@@ -30,6 +30,7 @@ const routes = [
   "/",
   "/about",
   "/services",
+  "/services/flat-fee-tox",
   ...categories.map((slug) => `/services/${slug}`),
   "/contact",
   "/privacy",

@@ -23,7 +23,7 @@ export const beforeAfterResults = [
     category: "Tox Treatment",
     image: "/images/before-after/tox-results-03.webp",
     alt: "Upper forehead treatment comparison",
-    tags: ["botox-fillers", "flat-fee-tox"],
+    tags: ["botox-fillers"],
     featured: false,
   },
 ];
