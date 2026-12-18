@@ -10,12 +10,17 @@ function formatPrice(price) {
   const formatted = new Intl.NumberFormat("en-US", {
     style: "currency",
     currency: "USD",
+    minimumFractionDigits: 0,
     maximumFractionDigits: 2,
   }).format(price.amount);
 
-  return price.varies
-    ? `From ${formatted} · price varies`
-    : formatted;
+  if (price.displayAsPlus) {
+  return `${formatted}+`;
+}
+
+return price.varies
+  ? `From ${formatted} · price varies`
+  : formatted;
 }
 
 export default function ServiceCard({
@@ -42,6 +47,11 @@ export default function ServiceCard({
         </span>
 
         <div className="flex flex-wrap gap-2">
+          {service.flatFee && (
+            <span className="border border-[#D4AD65] bg-[#F7EACF] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#795727]">
+              Flat Fee
+            </span>
+          )}
           {service.isAddOn && (
             <span className="border border-[#D9CBB6] px-3 py-1 text-[10px] uppercase tracking-wider text-[#94703B]">
               Add-on
@@ -62,12 +72,32 @@ export default function ServiceCard({
           {service.name}
         </h3>
 
-        <p className="mt-4 text-sm leading-relaxed text-[#756B60]">
+      {/* Price and duration */}
+      <div className="mt-4 flex flex-wrap items-baseline gap-2">
+        <span
+          className={
+            service.flatFee
+              ? "font-serif text-2xl font-medium text-[#986E2D]"
+              : "text-sm leading-relaxed text-[#756B60]"
+          }
+        >
           {formatPrice(service.price)}
-          {service.durationMinutes
-            ? ` · ${service.durationMinutes} min`
-            : ""}
+          {service.flatFee ? " flat" : ""}
+        </span>
+
+        {service.durationMinutes && (
+          <span className="text-sm text-[#756B60]">
+            · {service.durationMinutes} min
+          </span>
+        )}
+      </div>
+
+      {/* Approved website description */}
+      {service.displayDescription && (
+        <p className="mt-4 text-sm leading-7 text-stone-600">
+          {service.displayDescription}
         </p>
+      )}
 
       </div>
 

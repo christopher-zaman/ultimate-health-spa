@@ -25,7 +25,9 @@
   {
     "id": "1000f-258f1ede-4e11-4ccd-9565-da30274e7783",
     "sourceName": "Wrinkle Treatment (Upper Face) Tox",
-    "name": "Wrinkle Treatment (Upper Face) Tox",
+    "name": "Upper Face Tox",
+    "displayDescription": "Includes forehead lines, frown lines (11s), and crow's feet. Your flat fee includes Letybo or Xeomin.",
+    "flatFee": true,
     "sourceCategory": "Botox",
     "categoryId": "botox-fillers",
     "sourceDescription": "Smooth forehead lines, soften frown lines (\"11s\"), and reduce crow's feet with expert upper face wrinkle relaxer injections at Ultimate Health Spa in Leesburg, FL. Our experienced medical providers customize every treatment using  Xeomin® to create refreshed, natural-looking results while preserving facial expression. Treatments are quick, minimally invasive, and require little to no downtime, making them perfect for busy professionals. Whether you're looking to prevent wrinkles or reverse visible signs of aging, we'll create a personalized treatment plan to help you look rested, confident, and refreshed.",
@@ -548,27 +550,7 @@
     "bookingStatus": "untested",
     "publicationStatus": "published"
   },
-  {
-    "id": "1000f-9246b33e-08d6-43f1-a3a2-9579a28fc017",
-    "sourceName": "Botox Glass Facial",
-    "name": "Botox Glass Facial",
-    "sourceCategory": "Advanced Skin Therapy",
-    "categoryId": "facials-skincare",
-    "sourceDescription": "This luxury treatment combines the skin-smoothing power of Daxxify microtoxin with a custom microneedling protocol to visibly blur pores, soften fine lines, and give the skin a luminous, “glass-like” finish. Unlike traditional Botox facials, Daxxify offers results that last up to 6 months. Ideal before special events or as a quarterly refresh, this facial is the ultimate skin-polishing experience for glowing, makeup-optional confidence.",
-    "price": {
-      "amount": 650.0,
-      "varies": false,
-      "hidden": false
-    },
-    "durationMinutes": 35,
-    "isAddOn": false,
-    "bookingUrlCandidate": "https://ultimatehealthspa.glossgenius.com/services?service_token=1000f-9246b33e-08d6-43f1-a3a2-9579a28fc017&location_token=1003d-500f1570-06eb-468c-be81-a2eafc32835c",
-    "sourceImageUrl": "https://static.glossgenius.com/public/service/8c4a4961d2b7378df914756efcdd7b8a68088c7e/image/b81923886e1acade9e6653318c143235.jpg",
-    "reviewNotes": [],
-    "reviewStatus": "pending",
-    "bookingStatus": "untested",
-    "publicationStatus": "published"
-  },
+  
   {
     "id": "1000f-51c2e0eb-56da-425c-9824-e1d5c19c74aa",
     "sourceName": "Microneedling",
@@ -634,29 +616,7 @@
     "bookingStatus": "untested",
     "publicationStatus": "published"
   },
-  {
-    "id": "1000f-a7c6749b-6bdd-47b7-897e-fb51c444cdde",
-    "sourceName": "Korean Glass Skin facial",
-    "name": "Korean Glass Skin facial",
-    "sourceCategory": "Advanced Skin Therapy",
-    "categoryId": "facials-skincare",
-    "sourceDescription": "Our Korean Glass Skin Facial is a luxurious, multi-step treatment inspired by Korean beauty rituals. Designed to deeply hydrate, brighten, and refine the skin, this facial includes double cleansing, gentle exfoliation, hydrating serums, essence infusion, and a glass skin mask for a poreless, radiant glow.\n\nPerfect for dull, dry, or uneven skin and safe for all skin types.\n\n📍 Available now at Ultimate Health Spa, Leesburg’s destination for global skincare.\n\n",
-    "price": {
-      "amount": 180.0,
-      "varies": false,
-      "hidden": false
-    },
-    "durationMinutes": 90,
-    "isAddOn": false,
-    "bookingUrlCandidate": "https://ultimatehealthspa.glossgenius.com/services?service_token=1000f-a7c6749b-6bdd-47b7-897e-fb51c444cdde&location_token=1003d-500f1570-06eb-468c-be81-a2eafc32835c",
-    "sourceImageUrl": "https://static.glossgenius.com/public/service/a3dc9f407f3d3321c20e8b55e842bf03af7fe3d0/image/5975f659b8b3d4593bf65ed9041ecc59.jpg",
-    "reviewNotes": [
-      "Similar Korean facial entries at $185 and $180; confirm distinct services or duplicate."
-    ],
-    "reviewStatus": "pending",
-    "bookingStatus": "untested",
-    "publicationStatus": "published"
-  },
+  
   {
     "id": "1000f-4b0ce805-6fb3-462b-9f46-54872517b9a0",
     "sourceName": "Vampire Facial® (PRP Microneedling)",
@@ -1311,7 +1271,9 @@
   {
     "id": "1000f-9c1de42a-5791-4509-bec1-3428066ca45d",
     "sourceName": "Wrinkle Treatment (Full Face) Tox",
-    "name": "Wrinkle Treatment (Full Face) Tox",
+    "name": "Full Face Tox",
+    "displayDescription": "Includes forehead, frown lines, crow's feet, brow lift, bunny lines, lip flip, chin dimpling, and gummy smile. Your flat fee includes Letybo or Xeomin.",
+    "flatFee": true,
     "sourceCategory": "Botox",
     "categoryId": "botox-fillers",
     "sourceDescription": "Achieve a refreshed, balanced, and naturally youthful appearance with full face wrinkle relaxer treatments at Ultimate Health Spa in Leesburg, FL. Our experienced medical providers use Xeomin® to soften dynamic wrinkles, restore facial harmony, and help prevent deeper lines from forming. Rather than treating a single area, full face treatment takes a comprehensive approach by addressing multiple muscles to create natural, balanced results.\n\nCommon treatment areas include the forehead, frown lines (\"11s\"), crow's feet, bunny lines, lip lines, chin dimpling, gummy smile, brow lift, jawline slimming, and neck bands when appropriate. Every treatment plan is customized to your unique facial anatomy and aesthetic goals, ensuring you still look like yourself, just more refreshed.\n\nWrinkle relaxer treatments are quick, require little to no downtime, and are ideal for patients seeking a non-surgical facial rejuvenation option with natural-looking results.\n\n",
@@ -1649,10 +1611,11 @@
     "categoryId": "mental-wellness",
     "sourceDescription": "Experience breakthrough mental wellness with ExoMind TMS Therapy — a non-invasive, FDA-cleared treatment designed to improve focus, mood, and emotional balance. This 30-minute session uses targeted magnetic pulses to gently stimulate key areas of the brain associated with mental health and cognitive function.\nPerfect for those navigating stress, burnout, anxiety, or brain fog. No downtime. Just results.",
     "price": {
-      "amount": 599.0,
-      "varies": false,
-      "hidden": true
-    },
+    "amount": 599,
+    "varies": true,
+    "hidden": false,
+    "displayAsPlus": true
+  },
     "durationMinutes": 30,
     "isAddOn": false,
     "bookingUrlCandidate": "https://ultimatehealthspa.glossgenius.com/services?service_token=1000f-df8c6f30-36f6-445f-bc17-95158dc78c49&location_token=1003d-500f1570-06eb-468c-be81-a2eafc32835c",
@@ -1883,15 +1846,16 @@
   {
     "id": "1000f-45c4627a-82f0-4eb5-b13a-e7c1559c7e9c",
     "sourceName": "Smooth Move Thursday!",
-    "name": "Smooth Move Thursday!",
+    "name": "Smooth Move Thursday",
+    "displayDescription": "Full Brazilian wax for $40 every Thursday. Regularly $65. Prepayment is required to reserve your appointment.",  
     "sourceCategory": "Body Waxing",
     "categoryId": "waxing-lashes",
     "sourceDescription": "PRE-Pay your wax and save your spot!\nFull Brazilian wax for just $40 ($65reg.) ",
     "price": {
-      "amount": 40.5,
-      "varies": false,
-      "hidden": false
-    },
+    "amount": 40,
+    "varies": false,
+    "hidden": false
+  },
     "durationMinutes": 45,
     "isAddOn": false,
     "bookingUrlCandidate": "https://ultimatehealthspa.glossgenius.com/services?service_token=1000f-45c4627a-82f0-4eb5-b13a-e7c1559c7e9c&location_token=1003d-500f1570-06eb-468c-be81-a2eafc32835c",
@@ -1904,7 +1868,7 @@
   {
     "id": "1000f-63249c69-afa9-472a-943e-c23ad9a2fbec",
     "sourceName": "Masseters",
-    "name": "Masseters",
+    "name": "Masseter Botox",
     "sourceCategory": "None",
     "categoryId": "botox-fillers",
     "sourceDescription": "Achieve facial harmony and jawline definition with our Masseters treatment—perfect for sculpting a more contoured and slender appearance.\n\nSimple: TMJ Relief, Jaw Clenching, Jawline slimming ",
@@ -1951,10 +1915,10 @@
     "categoryId": "botox-fillers",
     "sourceDescription": "*** Service special for June 12th only***",
     "price": {
-      "amount": 149.0,
-      "varies": false,
-      "hidden": true
-    },
+    "amount": 149,
+    "varies": false,
+    "hidden": false
+  },  
     "durationMinutes": 30,
     "isAddOn": false,
     "bookingUrlCandidate": "https://ultimatehealthspa.glossgenius.com/services?service_token=1000f-b14a7eb9-8f9d-4eff-8eb3-66104e1d71c4&location_token=1003d-500f1570-06eb-468c-be81-a2eafc32835c",

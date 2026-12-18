@@ -31,8 +31,12 @@ export default function ServiceDetail() {
     includeDrafts: preview,
   });
 
-  const treatments = services.filter(
-    (service) => !service.isAddOn
+  const treatments = services
+  .filter((service) => !service.isAddOn)
+  .sort(
+    (a, b) =>
+      Number(Boolean(b.flatFee)) -
+      Number(Boolean(a.flatFee))
   );
 
   const addOns = services.filter(
