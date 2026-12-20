@@ -3,6 +3,7 @@ import { useEffect, useRef } from "react";
 import GoldButton from "../components/GoldButton";
 import { business } from "../content/business";
 import "./About.css";
+import MeetTheTeam from "../components/MeetTheTeam";
 
 const treatments = [
   "Facials & Skincare",
@@ -251,6 +252,9 @@ export default function About() {
           </div>
         </div>
       </section>
+
+      {/* Meet the Team */}
+      <MeetTheTeam />
 
       {/* SLIM SCROLLING SERVICE BANNER */}
       <ServiceTicker />
