@@ -10,6 +10,29 @@ const primary = [
   { name: "Contact", path: "/contact" },
 ];
 
+const serviceLinks = [
+  {
+    id: "flat-fee-tox",
+    name: "Flat Fee Botox",
+    path: "/services/flat-fee-tox",
+  },
+  ...categories,
+];
+
+const serviceLinkClass = ({ isActive }) =>
+  [
+    "block rounded-md border px-4 py-2.5 text-sm",
+    "transition-colors duration-200",
+    "hover:border-[#C8A45E]",
+    "hover:bg-[#F9F3E7]",
+    "hover:text-[#A67C32]",
+    "focus-visible:outline-2",
+    "focus-visible:outline-[#A67C32]",
+    isActive
+      ? "border-[#C8A45E] bg-[#F9F3E7] font-semibold text-[#795727]"
+      : "border-transparent text-[#4B4035]",
+  ].join(" ");
+
 export default function Navbar() {
   const location = useLocation();
 
@@ -136,33 +159,17 @@ export default function Navbar() {
         </Link>
 
         <div className="my-1 border-t border-[#E8DCC8]" />
-        {/* Featured Flat Fee Botox */}
-        <Link
-          to="/services/flat-fee-tox"
-          className="mb-2 block rounded-md border border-[#D9CBB6] bg-[#F9F3E7] px-4 py-3 text-sm font-semibold text-[#795727] transition-colors duration-300 hover:bg-[#34291F] hover:text-[#F4D993]"
-        >
-          Flat Fee Botox
-        </Link>
-
-        {categories.map((c) => (
-          <Link
-            key={c.id}
-            to={c.path}
-            className="
-              block rounded-md border border-transparent
-              px-4 py-2.5 text-sm text-[#4B4035]
-              transition-all duration-200
-              hover:border-[#C8A45E]
-              hover:bg-[#F9F3E7]
-              hover:text-[#A67C32]
-              focus-visible:border-[#C8A45E]
-              focus-visible:bg-[#F9F3E7]
-              focus-visible:outline-none
-            "
+       {/* Service navigation */}
+        {serviceLinks.map((service) => (
+          <NavLink
+            key={service.id}
+            to={service.path}
+            end
+            className={serviceLinkClass}
           >
-            {c.name}
-          </Link>
-        ))}
+            {service.name}
+          </NavLink>
+        ))}      
       </div>
     </div>
   </div>
@@ -230,23 +237,24 @@ export default function Navbar() {
               >
                 View All Services
               </Link>
-              {/* Featured Flat Fee Botox */}
-              <Link
-                to="/services/flat-fee-tox"
-                onClick={() => setOpen(false)}
-                className="block border-l-2 border-[#D4AD65] pl-3 text-sm font-semibold text-[#795727]"
-              >
-                Flat Fee Botox
-              </Link>
-              {categories.map((c) => (
-                <Link
-                  key={c.id}
-                  to={c.path}
+              {/* Mobile service navigation */}
+              {serviceLinks.map((service) => (
+                <NavLink
+                  key={service.id}
+                  to={service.path}
+                  end
                   onClick={() => setOpen(false)}
-                  className="block text-sm text-stone-700"
+                  className={({ isActive }) =>
+                    [
+                      "block border-l-2 pl-3 text-sm transition-colors",
+                      isActive
+                        ? "border-[#D4AD65] font-semibold text-[#795727]"
+                        : "border-transparent text-stone-700",
+                    ].join(" ")
+                  }
                 >
-                  {c.name}
-                </Link>
+                  {service.name}
+                </NavLink>
               ))}
             </div>
           )}
