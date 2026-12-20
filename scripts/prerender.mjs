@@ -27,6 +27,7 @@ const categories = [
 ];
 
 const routes = [
+  "/team/soni-gomez",
   "/",
   "/about",
   "/services",

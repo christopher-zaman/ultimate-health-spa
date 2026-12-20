@@ -1,3 +1,4 @@
+import ProviderPage from "./pages/ProviderPage";
 
 import { Routes, Route } from "react-router-dom";
 
@@ -27,6 +28,7 @@ export default function App() {
       <main id="main-content">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/team/soni-gomez" element={<ProviderPage />} />
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
           <Route path="/services/flat-fee-tox" element={<FlatFeeTox />}/>

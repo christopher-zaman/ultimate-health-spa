@@ -7,6 +7,10 @@ const origin = "https://www.theultimatehealthspa.com";
 const socialImage = `${origin}/og-image.jpg`;
 const defaultDescription = "Discover facials, skincare, aesthetics, and wellness treatments at Ultimate Health Spa in Leesburg, Florida. Explore services and book online.";
 const pageSEO = {
+  "/team/soni-gomez": [
+    "Soni Gomez | Waxing & Facials in Leesburg, FL | Ultimate Health Spa",
+    "Explore waxing, facials, brows and lash services with Soni Gomez at Ultimate Health Spa in Leesburg, Florida. View pricing and book online.",
+  ],
   "/": ["Ultimate Health Spa | Spa & Aesthetics in Leesburg, FL", defaultDescription],
   "/about": ["About Ultimate Health Spa | Leesburg, FL", "Learn about Ultimate Health Spa in Leesburg, Florida, and explore our approach to spa, skincare, and aesthetic services."],
   "/services": ["Spa & Aesthetic Services in Leesburg, FL | Ultimate Health Spa", "Browse facials, microneedling, waxing, fillers, body contouring, and wellness services at Ultimate Health Spa in Leesburg, Florida."],

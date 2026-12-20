@@ -16,7 +16,7 @@ export const testimonials = [
     category: "Facials & Skincare",
     source: "Google",
     featured: true,
-    tags: ["facials-skincare"],
+    tags: ["facials-skincare", "soni-gomez"],
     rating: 5,
     quote:
       "I just had the most amazing HydraFacial with Soni - my skin is glowing! I've had many facials & this was one of the best I've ever had. Ultimate Health Spa is beautiful & serene.",
@@ -38,7 +38,7 @@ export const testimonials = [
     category: "Waxing",
     source: "Google",
     featured: false,
-    tags: ["waxing-lashes"],
+    tags: ["waxing-lashes", "soni-gomez"],
     rating: 5,
     quote:
       "The waxing itself was smooth and fast. Very professional!",

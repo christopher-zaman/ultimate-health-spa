@@ -100,6 +100,18 @@ return (
   </section>
 )}
 
+      {category.id === "waxing-lashes" && (
+        <aside className="mt-10 flex flex-wrap items-center justify-between gap-6 bg-[#34291F] p-8 text-white">
+          <div>
+            <p className="mb-2 text-sm uppercase tracking-widest text-[#F4D993]">Lake County’s #1 Waxer</p>
+            <h2 className="font-serif text-3xl">Meet Soni Gomez</h2>
+          </div>
+          <Link to="/team/soni-gomez" className="rounded-full bg-[#D4AD65] px-6 py-4 font-semibold text-[#34291F]">
+            Explore Soni’s services →
+          </Link>
+        </aside>
+      )}
+
       <section
         aria-labelledby="available-treatments"
         className="mt-12"
