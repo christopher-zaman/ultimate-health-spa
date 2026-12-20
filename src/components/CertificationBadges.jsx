@@ -42,8 +42,9 @@ export default function CertificationBadges({
               alt={`${certification.title} – Cellular Medicine Association`}
               width="340"
               height="92"
-              loading="lazy"
+              loading="eager"
               decoding="async"
+              referrerPolicy="no-referrer"
             />
           </a>
         ))}
