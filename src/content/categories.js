@@ -6,7 +6,7 @@ export const categories = [
   },
   {
     "id": "botox-fillers",
-    "name": "Botox & Dermal Fillers",
+    "name": "Tox & Dermal Fillers",
     "path": "/services/botox-fillers"
   },
   {

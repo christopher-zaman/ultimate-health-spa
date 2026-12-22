@@ -29,19 +29,19 @@ export const categoryContent = {
   },
 
   "botox-fillers": {
-    eyebrow: "Botox & Dermal Fillers in Leesburg, Florida",
+    eyebrow: "Tox & Dermal Fillers in Leesburg, Florida",
     intro:
-      "Browse injectable aesthetic services offered by Ultimate Health Spa in Leesburg, FL, including Botox and dermal filler options. Explore individual treatments and contact the spa about consultation requirements, suitability, and appointment availability.",
+      "Browse injectable aesthetic services offered by Ultimate Health Spa in Leesburg, FL, including Tox and dermal filler options. Explore individual treatments and contact the spa about consultation requirements, suitability, and appointment availability.",
     highlights: [
-      "Botox treatment options",
+      "Tox treatment options",
       "Dermal filler services",
       "Consultation and booking information",
     ],
     faqs: [
       {
-        question: "What is the difference between Botox and dermal fillers?",
+        question: "What is the difference between Tox and dermal fillers?",
         answer:
-          "Botox-type treatments and dermal fillers are different categories of injectable aesthetics. The appropriate option depends on individual goals, medical history, and an assessment by a qualified provider.",
+          "Tox treatments and dermal fillers are different categories of injectable aesthetics. The appropriate option depends on individual goals, medical history, and an assessment by a qualified provider.",
       },
       {
         question: "Do I need a consultation?",

@@ -23,7 +23,7 @@ const pageSEO = {
 };
 const categoryDescriptions = {
   "facials-skincare": "Explore facials and skincare treatments at Ultimate Health Spa in Leesburg, Florida. View services and book online.",
-  "botox-fillers": "Explore Botox and dermal filler services at Ultimate Health Spa in Leesburg, Florida. View treatment options and booking details.",
+  "botox-fillers": "Explore Tox and dermal filler services at Ultimate Health Spa in Leesburg, Florida. View treatment options and booking details.",
   "advanced-skin": "Explore microneedling and advanced skin treatments at Ultimate Health Spa in Leesburg, Florida. Browse available services.",
   "waxing-lashes": "Explore waxing, brows, and lash services at Ultimate Health Spa in Leesburg, Florida. Browse treatments and book online.",
   "body-contouring": "Explore body contouring services at Ultimate Health Spa in Leesburg, Florida. View treatments and booking options.",

@@ -42,7 +42,7 @@ export default function Hero() {
           Home of the
           <br />
           <span className="text-[#F4D993]">
-            Flat Fee Botox
+            Flat Fee Tox
           </span>
         </h1>
 
@@ -60,7 +60,7 @@ export default function Hero() {
         <div className="mt-10 flex flex-wrap items-center gap-5">
 
           <GoldButton to="/services/flat-fee-tox">
-            EXPLORE FLAT FEE BOTOX
+            EXPLORE FLAT FEE TOX
           </GoldButton>
 
           <a

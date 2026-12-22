@@ -13,7 +13,7 @@ const primary = [
 const serviceLinks = [
   {
     id: "flat-fee-tox",
-    name: "Flat Fee Botox",
+    name: "Flat Fee Tox",
     path: "/services/flat-fee-tox",
   },
   ...categories,

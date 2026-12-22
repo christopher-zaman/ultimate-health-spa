@@ -47,7 +47,7 @@ export const toxFaqs = [
   {
     question: "Can I book individual treatment areas?",
     answer:
-      "Yes. Select treatments, including Masseter Botox, Lip Flip, and Tox Brow Lift, are also available to book individually.",
+      "Yes. Select treatments, including Masseter Tox, Lip Flip, and Tox Brow Lift, are also available to book individually.",
   },
   {
     question: "Which treatment package is right for me?",

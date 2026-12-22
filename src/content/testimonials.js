@@ -8,7 +8,7 @@ export const testimonials = [
     tags: ["botox-fillers", "flat-fee-tox"],
     rating: 5,
     quote:
-      "Amanda did an amazing job with my Botox. She took the time to explain everything, gave me honest recommendations for what would work best for me, and made the entire experience feel easy and stress-free.",
+      "She took the time to explain everything, gave me honest recommendations for what would work best for me, and made the entire experience feel easy and stress-free.",
   },
   {
     id: "meredith-c",

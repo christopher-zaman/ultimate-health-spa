@@ -78,7 +78,7 @@ export default function FeaturedPromotions() {
               </p>
 
               <h3 className="text-balance font-serif text-4xl font-normal leading-tight text-[#34291F] md:text-5xl">
-                Flat Fee Botox
+                Flat Fee Tox
               </h3>
 
               <p className="mt-6 leading-8 text-stone-600">
@@ -112,7 +112,7 @@ export default function FeaturedPromotions() {
 
               <div className="mt-auto pt-10">
                 <GoldButton to="/services/flat-fee-tox">
-                  EXPLORE FLAT FEE BOTOX
+                  EXPLORE FLAT FEE TOX
                 </GoldButton>
               </div>
 

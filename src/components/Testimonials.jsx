@@ -94,7 +94,7 @@ export default function Testimonials({
                 </p>
 
                 <p className="mt-3 text-xs uppercase tracking-[.18em] text-[#C9BBAA]">
-                  {review.source} Review
+                  {review.source + "\u00A0Review"}
                 </p>
               </figcaption>
             </figure>

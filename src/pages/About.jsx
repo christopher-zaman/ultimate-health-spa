@@ -7,7 +7,7 @@ import MeetTheTeam from "../components/MeetTheTeam";
 
 const treatments = [
   "Facials & Skincare",
-  "Botox & Dermal Fillers",
+  "Tox & Dermal Fillers",
   "Microneedling",
   "Morpheus8",
   "Rejuran Skin Rejuvenation",
@@ -189,7 +189,7 @@ export default function About() {
 
             <ul className="about-services-list">
               <li>
-                <strong>Botox & Dermal Fillers</strong> —
+                <strong>Tox & Dermal Fillers</strong> —
                 Natural, youthful results without the
                 overdone look, administered by Amanda
                 Gaskin, Nurse Injector and owner.
